@@ -1,0 +1,7 @@
+echo "# EasY-minning" >> README.md 
+git init 
+git add README.md 
+git commit -m "první commit" 
+git branch -M main 
+git remote add origin https://github.com/malajlejs-lgtm/EasY-minning.git
+ git push -u origin main
